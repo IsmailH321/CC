@@ -270,7 +270,7 @@ In Index.jsp code (Change the key if required):
         </script>
 
         <script async defer
-            src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDpgTI69Ikjy2WNJQxfS8h6WtYJCSN_iCI&callback=initMap">
+            src="your-api-id-here">
         </script>
     </body>
 </html>
