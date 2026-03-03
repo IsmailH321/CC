@@ -370,3 +370,38 @@ sudo sam local start-apt
 
 
 
+##Implement FOSS-Cloud Functionality VSI (Virtual Server Infrastructure) Infrastructure as a Service (IaaS), Storage
+
+
+Open VMware
+create new virtual machine> Next> In installer disk img file click browse and select "FOSS cloud installer 1.2.20" >Next
+In Guest operating system choose "Linux" and in version choose "Other Linux 5.x kernel 64 bit"> Next
+Name Virtual Machine> Next> Max. disk size set "135.0"> Next
+Click customize hardware> In Memory section> Memory for virtual machine select "10088"
+click processors in left panel select No. of processors=2, No. of cores per processsor=1 and in virtualiztion engine click "Virtualize Intel VT" option
+click close> Finish> power on the virtual machine
+It will ask enter device which u want to use, and will show avl device type it in and type yes for auto ip allocation
+It will ask for localhost login, The username=root, password=admin and note the Ip addrs below the FOSS cloud logo
+Now type that IP addrs in browser and login as username=admin and passwd=admin
+Done
+
+
+
+
+
+##Implement FOSS-Cloud Functionality - VSI Platform as a Service (PaaS)
+
+
+Open VMware
+create new virtual machine> Next> In installer disk img file click browse and select "FOSS cloud installer 1.2.20" >Next
+In Guest operating system choose "Linux" and in version choose "Other Linux 5.x kernel 64 bit"> Next
+Name Virtual Machine> Next> Max. disk size set "135.0"> Next
+Click customize hardware> In Memory section> Memory for virtual machine select "10088"
+click processors in left panel select No. of processors=2, No. of cores per processsor=2 and in virtualiztion engine click "Virtualize Intel VT" option
+click close> Finish> power on the virtual machine
+It will ask enter device which u want to use, and will show avl device type it in and type yes for auto ip allocation
+It will ask for localhost login, The username=root, password=admin and note the Ip addrs below the FOSS cloud logo
+Now type that IP addrs in browser and login as username=admin and passwd=admin
+Now in left panel> Virtual Machine> Profiles> Create>
+Done
+Done
